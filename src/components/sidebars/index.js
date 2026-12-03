@@ -15,3 +15,4 @@ export * from "./Sidebar14/Sidebar14";
 export * from "./Sidebar15/Sidebar15";
 export * from "./Sidebar16/Sidebar16";
 export * from "./Sidebar17/Sidebar17";
+export * from "./Sidebar18/Sidebar18";

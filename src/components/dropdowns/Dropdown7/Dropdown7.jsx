@@ -36,6 +36,8 @@ export const Dropdown7 = () => {
   const activeItem = items[active];
   const height = subRef.current?.clientHeight || 168;
 
+  console.log("height:", height);
+
   return (
     <section className="page dropdown-7-page">
       <div className={`dropdown-7 ${open ? "open" : ""}`}>

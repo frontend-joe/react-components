@@ -1,0 +1,163 @@
+@import url("https://unpkg.com/@phosphor-icons/web@2.1.2/src/regular/style.css");
+
+.page.sidebar-18-page {
+  font-family: "Euclid Circular B", "Poppins";
+}
+
+.page.sidebar-18-page::after {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background-color: #073e77;
+  background-image: url("bg.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: 30%;
+}
+
+.sidebar-18 {
+  position: fixed;
+  top: 24px;
+  left: 24px;
+  bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 260px;
+  border-radius: 34px;
+  padding: 0 16px;
+  backdrop-filter: blur(30px);
+  box-shadow:
+    inset 0 1px 1px rgb(255 255 255 / 35%),
+    inset 0 -1px 1px rgb(255 255 255 / 10%),
+    inset 0 0 60px rgb(255 255 255 / 6%),
+    0 24px 60px rgb(0 0 0 / 25%);
+}
+
+.sidebar-18 header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 72px;
+  padding: 10px 16px 0;
+  border-bottom: 1px solid rgb(255 255 255 / 8%);
+}
+
+.sidebar-18 header .logo {
+  height: 20px;
+}
+
+.sidebar-18 header h1 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: rgb(255 255 255 / 95%);
+}
+
+.sidebar-18 .icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  font-size: 18px;
+}
+
+.sidebar-18 .chevron {
+  font-size: 15px;
+  transition: rotate 0.3s;
+}
+
+.sidebar-18 .menu-icon {
+  margin-left: auto;
+  color: rgb(255 255 255 / 95%);
+}
+
+.sidebar-18 ul {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.sidebar-18 .nav {
+  flex: 1;
+}
+
+.sidebar-18 .nav > li:last-child {
+  margin-top: auto;
+  margin-bottom: 16px;
+}
+
+.sidebar-18 button {
+  position: relative;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  height: 50px;
+  width: 100%;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+  padding: 0 16px;
+  text-align: left;
+  color: rgb(255 255 255 / 95%);
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.sidebar-18 button p {
+  flex: 1 1 auto;
+  margin: 0;
+}
+
+.sidebar-18 .nav > li.active > button {
+  background: rgb(255 255 255 / 10%);
+}
+
+.sidebar-18 .nav > li:not(.active) > button:hover,
+.sidebar-18 .sub-menu button:hover {
+  background: rgb(255 255 255 / 3%);
+}
+
+.sidebar-18 .nav > li.active > button .chevron {
+  rotate: -180deg;
+}
+
+.sidebar-18 .sub-menu {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.5s;
+}
+
+.sidebar-18 .sub-menu > ul {
+  overflow: hidden;
+}
+
+.sidebar-18 .nav > li.active > .sub-menu {
+  grid-template-rows: 1fr;
+}
+
+.sidebar-18 .sub-menu button {
+  padding-left: 48px;
+}
+
+.sidebar-18 .sub-menu button::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 24px;
+  translate: 0 -50%;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: rgb(255 255 255 / 35%);
+}

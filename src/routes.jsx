@@ -77,6 +77,7 @@ import {
   Sidebar15,
   Sidebar16,
   Sidebar17,
+  Sidebar18,
   Signup1,
   SliderExample,
   Table1Example,
@@ -418,6 +419,11 @@ export const routes = [
     name: "Sidebar17",
     path: "/sidebars/sidebars-17",
     element: <Sidebar17 />,
+  },
+  {
+    name: "Sidebar18",
+    path: "/sidebars/sidebars-18",
+    element: <Sidebar18 />,
   },
   {
     name: "Login4",
