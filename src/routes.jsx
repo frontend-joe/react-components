@@ -49,6 +49,7 @@ import {
   Navbar3,
   Navbar4,
   Navbar5,
+  Navbar6,
   Parallax1,
   Parallax2,
   PasswordStrengthExample,
@@ -404,6 +405,11 @@ export const routes = [
     name: "Navbar5",
     path: "/navbars/navbar-5",
     element: <Navbar5 />,
+  },
+  {
+    name: "Navbar6",
+    path: "/navbars/navbar-6",
+    element: <Navbar6 />,
   },
   {
     name: "Sidebar15",
